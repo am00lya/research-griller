@@ -1,0 +1,17 @@
+{
+  "description": "Point the agent at Research Griller's state when a session starts, resumes, is cleared, or is compacted in a project that opted in.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/session_start.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

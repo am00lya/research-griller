@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Research Griller's own notes. They belong in a student's project, never in
+# the plugin repository (see docs/development.md).
+.research-griller/

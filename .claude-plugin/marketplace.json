@@ -1,0 +1,15 @@
+{
+  "name": "research-griller",
+  "owner": { "name": "Research Griller contributors" },
+  "metadata": {
+    "description": "Research Griller: you reason. AI runs the numbers."
+  },
+  "plugins": [
+    {
+      "name": "research-griller",
+      "source": "./",
+      "description": "You reason. AI runs the numbers. A lab-mentor mode for research data analysis in Claude Code.",
+      "version": "0.1.0"
+    }
+  ]
+}

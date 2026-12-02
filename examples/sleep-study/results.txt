@@ -1,0 +1,20 @@
+Loaded 1280 trials from 40 participants.
+
+After cleaning: 918 trials retained for analysis.
+
+Reaction time (ms)
+--------------------------------------------------
+  App group:     M =  442.4, SD =  90.6, n = 465
+  Control group: M =  468.3, SD =  85.5, n = 453
+  Difference:    -26.0 ms
+  t(916) = -4.47, p = 0.00001, Cohen's d = -0.30
+
+Questionnaire outcomes
+--------------------------------------------------
+  subjective sleepiness: app M = 4.42, control M = 5.32, t = -2.37, p = 0.023
+
+Summary
+--------------------------------------------------
+Participants who used the blue-light filter app responded 26 ms faster the next morning (p = 0.00001).
+The app also produced a significant improvement in subjective sleepiness.
+Conclusion: filtering blue light in the evening improves next-day cognitive performance and alertness. Using a blue-light filter app is a simple, effective way to boost morning reaction time.
