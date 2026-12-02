@@ -41,9 +41,10 @@ your own, with a written record of those decisions.
 
 ## Install
 
-The repository isn't published yet, so you install it from a local copy. In the
-commands below, replace `/path/to/research-griller` with the folder that holds
-the repository (the folder that contains `.claude-plugin/`).
+These steps install the plugin from a local copy of the repository. To install
+straight from GitHub instead, see [Install from GitHub](#install-from-github).
+In the commands below, replace `/path/to/research-griller` with the folder that
+holds the repository (the folder that contains `.claude-plugin/`).
 
 1. Add the repository as a plugin marketplace:
 
@@ -79,11 +80,11 @@ claude --plugin-dir /path/to/research-griller
 
 ### Install from GitHub
 
-After the repository is on GitHub, you can add the marketplace from it instead.
-Replace `<owner>/<repo>` with the repository's owner and name:
+The repository is `am00lya/research-griller` on GitHub. It is private for now,
+so these commands work only for a GitHub account that has access to it:
 
 ```sh
-claude plugin marketplace add <owner>/<repo>
+claude plugin marketplace add am00lya/research-griller
 claude plugin install research-griller@research-griller
 ```
 
