@@ -312,9 +312,12 @@ compacted context never counts as your approval of a pending decision.
   test whether the coaching is good. Maintainers check that by hand; see
   [docs/development.md](docs/development.md).
 - The plugin works with Claude Code only.
-- No license has been chosen yet.
 
 ## Credits
 
 Research Griller is modeled on [VibeWise](https://github.com/nykooi1/vibe-wise),
 a learning-mode plugin for coding.
+
+## License
+
+Research Griller is released under the [MIT License](LICENSE).

@@ -3,5 +3,6 @@
   "version": "0.1.0",
   "description": "You reason. AI runs the numbers. A lab-mentor mode for research data analysis: you own every analytic decision, the agent runs only the steps you approve, and every decision is logged.",
   "author": { "name": "Research Griller contributors" },
+  "license": "MIT",
   "keywords": ["research", "data-analysis", "statistics", "learning", "mentoring"]
 }

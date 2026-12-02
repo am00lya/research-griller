@@ -37,6 +37,7 @@ copy.
 | `docs/development.md` | This page. |
 | `docs/demo.md` | Scripted walk-through of a defense and a grill session on the example. Contains spoilers. |
 | `README.md` | User-facing overview, installation, and quick start. |
+| `LICENSE` | The MIT License. |
 
 ## Run the unit tests
 
